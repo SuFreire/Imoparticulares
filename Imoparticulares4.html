@@ -1,0 +1,1069 @@
+<!DOCTYPE html>
+<html lang="pt-PT">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.5">
+    <title>IMOPARTICULARES – Venda o seu imóvel com dignidade | Evite o leilão</title>
+    <meta name="description" content="Venda antes do leilão. Proteja o seu património. Receba uma proposta justa em 48h. Especialistas em situações urgentes e penhoras.">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,400..700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        :root {
+            /* PALETA URGÊNCIA + CONFIANÇA */
+            --primary: #0f5c5f;        /* Verde confiança */
+            --primary-dark: #094a4c;
+            --primary-light: #1a7a7a;
+            --accent: #e67e22;          /* LARANJA - ação/urgência */
+            --accent-dark: #d35400;
+            --accent-soft: #fef5e8;
+            --gold: #f39c12;
+            --danger: #e74c3c;          /* Vermelho para urgência */
+            --bg-warm: #fffaf5;         /* Fundo quente e acolhedor */
+            --bg-soft: #fef9f0;
+            --text-dark: #2c3e50;
+            --text-soft: #5d6e7e;
+            --card-bg: #ffffff;
+            --border-soft: #f0e4d4;
+            --shadow-sm: 0 8px 18px rgba(0,0,0,0.02);
+            --shadow-md: 0 15px 25px -8px rgba(0,0,0,0.02);
+            --shadow-lg: 0 25px 35px -8px rgba(230,126,34,0.08);
+            --radius-lg: 48px;
+            --radius-md: 28px;
+            --radius-sm: 40px;
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            background: var(--bg-warm);
+            color: var(--text-dark);
+            line-height: 1.5;
+        }
+
+        .container {
+            max-width: 1280px;
+            margin: 0 auto;
+            padding: 0 2rem;
+        }
+
+        h1, h2, h3 {
+            font-weight: 600;
+            letter-spacing: -0.02em;
+        }
+
+        h1 {
+            font-size: 2.9rem;
+            line-height: 1.1;
+            color: var(--text-dark);
+        }
+
+        h2 {
+            font-size: 2rem;
+            margin-bottom: 1.2rem;
+            position: relative;
+            display: inline-block;
+        }
+        h2::after {
+            content: '';
+            position: absolute;
+            bottom: -8px;
+            left: 0;
+            width: 60px;
+            height: 4px;
+            background: var(--accent);
+            border-radius: 4px;
+        }
+
+        h3 {
+            font-size: 1.35rem;
+            margin-bottom: 0.6rem;
+        }
+
+        .btn {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 0.6rem;
+            font-weight: 600;
+            padding: 0.9rem 2.2rem;
+            border-radius: 60px;
+            border: none;
+            font-size: 1rem;
+            cursor: pointer;
+            transition: all 0.2s ease;
+            text-decoration: none;
+            line-height: 1;
+        }
+        .btn i {
+            font-size: 0.95rem;
+        }
+        .btn-primary {
+            background: var(--primary);
+            color: white;
+            box-shadow: 0 8px 16px rgba(9, 85, 87, 0.15);
+        }
+        .btn-primary:hover {
+            background: var(--primary-dark);
+            transform: translateY(-3px);
+            box-shadow: 0 16px 24px rgba(9, 85, 87, 0.25);
+        }
+        .btn-outline {
+            background: transparent;
+            color: var(--primary-dark);
+            border: 2px solid var(--primary-dark);
+        }
+        .btn-outline:hover {
+            background: var(--primary);
+            color: white;
+            border-color: var(--primary);
+        }
+        .btn-gold {
+            background: var(--gold);
+            color: #1e2f35;
+            box-shadow: 0 4px 12px rgba(243, 156, 18, 0.25);
+        }
+        .btn-gold:hover {
+            background: var(--accent);
+            color: white;
+            transform: translateY(-2px);
+        }
+        
+        .btn-emergency {
+            background: var(--accent);
+            color: white;
+            font-size: 1.1rem;
+            padding: 1.2rem 2.5rem;
+            box-shadow: 0 8px 20px rgba(230, 126, 34, 0.3);
+            font-weight: 700;
+        }
+        .btn-emergency:hover {
+            background: var(--accent-dark);
+            transform: translateY(-3px);
+            box-shadow: 0 12px 28px rgba(230, 126, 34, 0.4);
+        }
+
+        .navbar {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 1.5rem 0;
+        }
+        .logo {
+            font-size: 1.9rem;
+            font-weight: 700;
+            color: var(--primary-dark);
+            letter-spacing: -0.03em;
+        }
+        .nav-links {
+            display: flex;
+            gap: 2.2rem;
+            align-items: center;
+        }
+        .nav-links a {
+            color: var(--text-soft);
+            font-weight: 600;
+            font-size: 0.96rem;
+            border-bottom: 2px solid transparent;
+            padding-bottom: 5px;
+            text-decoration: none;
+            transition: all 0.2s;
+        }
+        .nav-links a:hover {
+            border-bottom-color: var(--accent);
+            color: var(--accent-dark);
+        }
+        .hamburger {
+            display: none;
+            font-size: 1.8rem;
+            color: var(--primary-dark);
+            cursor: pointer;
+        }
+
+        .hero {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            align-items: center;
+            background: linear-gradient(145deg, #fffaf5, #fff5e8);
+            border-radius: var(--radius-lg);
+            padding: 2.8rem 2.8rem;
+            margin: 1.5rem 0 3rem;
+            box-shadow: var(--shadow-md);
+            border: 1px solid rgba(230,126,34,0.1);
+        }
+        .hero-text {
+            flex: 1 1 50%;
+        }
+        .hero-text p {
+            font-size: 1.2rem;
+            color: var(--text-soft);
+            margin: 1.5rem 0 1.8rem;
+            max-width: 90%;
+            font-weight: 400;
+        }
+        
+        .highlights-row {
+            display: flex;
+            gap: 1.2rem;
+            margin: 1.5rem 0 1.8rem;
+            flex-wrap: wrap;
+        }
+        
+        .highlight-card {
+            flex: 1;
+            min-width: 200px;
+            background: white;
+            border-radius: 24px;
+            padding: 1.2rem 1.5rem;
+            box-shadow: 0 8px 16px rgba(0,0,0,0.04);
+            border: 1px solid var(--border-soft);
+            transition: all 0.3s ease;
+            display: flex;
+            align-items: center;
+            gap: 1rem;
+        }
+        
+        .highlight-card:hover {
+            transform: translateY(-4px);
+            box-shadow: 0 16px 24px rgba(230,126,34,0.12);
+            border-color: var(--accent);
+        }
+        
+        .highlight-card i {
+            font-size: 2.2rem;
+            color: var(--accent);
+            background: rgba(230,126,34,0.1);
+            padding: 0.8rem;
+            border-radius: 50%;
+            width: 3.5rem;
+            height: 3.5rem;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+        
+        .highlight-content {
+            flex: 1;
+        }
+        
+        .highlight-content h4 {
+            font-size: 0.9rem;
+            text-transform: uppercase;
+            letter-spacing: 0.03em;
+            color: var(--text-soft);
+            margin-bottom: 0.3rem;
+        }
+        
+        .highlight-content .highlight-value {
+            font-size: 1.6rem;
+            font-weight: 700;
+            color: var(--accent);
+            line-height: 1.2;
+        }
+        
+        .highlight-content .highlight-desc {
+            font-size: 0.85rem;
+            color: #8b6b4d;
+        }
+        
+        .badge-group {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 1rem;
+            margin: 1.8rem 0 1rem;
+        }
+        .badge {
+            background: var(--primary);
+            color: white;
+            padding: 0.4rem 1.2rem;
+            border-radius: 40px;
+            font-size: 0.9rem;
+            font-weight: 600;
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+        }
+        .badge-urgent {
+            background: var(--danger);
+            animation: pulse 1.5s infinite;
+        }
+        
+        @keyframes pulse {
+            0% { opacity: 1; transform: scale(1); }
+            50% { opacity: 0.9; transform: scale(1.02); }
+            100% { opacity: 1; transform: scale(1); }
+        }
+        
+        .hero-stats {
+            background: white;
+            border-radius: 36px;
+            padding: 2.4rem;
+            flex: 1 1 38%;
+            box-shadow: var(--shadow-lg);
+            border: 1px solid var(--border-soft);
+        }
+        .stat-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 1.8rem;
+        }
+        .stat-item .stat-number {
+            font-size: 2.2rem;
+            font-weight: 700;
+            color: var(--accent);
+            line-height: 1;
+        }
+        .stat-label {
+            font-size: 0.8rem;
+            text-transform: uppercase;
+            letter-spacing: 0.04em;
+            color: var(--text-soft);
+            font-weight: 600;
+        }
+        .hero-stats-footer {
+            margin-top: 1.8rem;
+            background: var(--accent-soft);
+            padding: 0.8rem;
+            border-radius: 40px;
+            font-size: 0.9rem;
+            font-weight: 600;
+            color: var(--accent-dark);
+            text-align: center;
+        }
+
+        .highlights-dual {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 1.5rem;
+            margin: 2.5rem 0;
+        }
+        
+        .highlight-card-large {
+            background: linear-gradient(105deg, var(--primary) 0%, var(--primary-dark) 100%);
+            color: white;
+            border-radius: 32px;
+            padding: 1.8rem 2rem;
+            box-shadow: 0 18px 30px -6px rgba(15,92,95,0.35);
+            border: 1px solid rgba(255,255,255,0.2);
+            display: flex;
+            align-items: center;
+            gap: 1.5rem;
+            transition: transform 0.3s ease;
+        }
+        
+        .highlight-card-large:hover {
+            transform: translateY(-4px);
+        }
+        
+        .highlight-card-large i {
+            font-size: 2.5rem;
+            color: var(--gold);
+            background: rgba(255,255,255,0.1);
+            padding: 1rem;
+            border-radius: 50%;
+            width: 4.5rem;
+            height: 4.5rem;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+        
+        .highlight-card-large .highlight-text {
+            flex: 1;
+            font-weight: 500;
+            font-size: 1.15rem;
+        }
+        
+        .badge-pais {
+            background: rgba(255,255,255,0.2);
+            padding: 0.2rem 0.9rem;
+            border-radius: 50px;
+            margin-left: 0.6rem;
+            font-weight: 700;
+            display: inline-block;
+            margin-top: 0.5rem;
+        }
+
+        .grid-4 {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 1.8rem;
+            margin-top: 1.5rem;
+        }
+        .card {
+            background: white;
+            border-radius: var(--radius-md);
+            padding: 2rem 1.6rem;
+            border: 1px solid var(--border-soft);
+            box-shadow: var(--shadow-sm);
+            transition: all 0.2s;
+        }
+        .card:hover {
+            border-color: var(--accent);
+            box-shadow: 0 18px 30px -6px rgba(230,126,34,0.12);
+        }
+        .card i {
+            font-size: 2rem;
+            color: var(--accent);
+            margin-bottom: 1.3rem;
+        }
+        .card p {
+            color: var(--text-soft);
+            font-size: 0.95rem;
+        }
+        .price-tag {
+            font-weight: 700;
+            color: var(--accent);
+            background: var(--accent-soft);
+            padding: 0.25rem 1rem;
+            border-radius: 50px;
+            display: inline-block;
+            margin-top: 0.8rem;
+        }
+        
+        .market-update {
+            font-size: 0.7rem;
+            color: #8b6b4d;
+            margin-top: 0.3rem;
+        }
+
+        .section-dark {
+            background: var(--bg-soft);
+            border-radius: var(--radius-lg);
+            padding: 3rem 2.5rem;
+            margin: 4rem 0;
+        }
+
+        .comparison-section {
+            margin: 2.5rem 0;
+        }
+        .comparison-table-wrapper {
+            background: white;
+            border-radius: var(--radius-sm);
+            padding: 2.5rem 2.5rem;
+            border: 1px solid var(--border-soft);
+            box-shadow: var(--shadow-md);
+            overflow-x: auto;
+        }
+        .comparison-table {
+            width: 100%;
+            border-collapse: collapse;
+            font-size: 0.9rem;
+            min-width: 700px;
+        }
+        .comparison-table th {
+            text-align: left;
+            padding: 1rem 0.8rem;
+            background: var(--accent-soft);
+            color: var(--primary-dark);
+            font-weight: 700;
+            border-bottom: 3px solid var(--accent);
+        }
+        .comparison-table td {
+            padding: 1rem 0.8rem;
+            border-bottom: 1px solid var(--border-soft);
+            vertical-align: top;
+        }
+        .comparison-table tr:last-child td {
+            border-bottom: none;
+        }
+        .comparison-table .highlight-col {
+            background: rgba(230,126,34,0.05);
+            border-left: 3px solid var(--accent);
+            font-weight: 600;
+        }
+        .star-badge {
+            background: var(--gold);
+            color: #1e2f35;
+            font-size: 0.7rem;
+            padding: 0.25rem 0.8rem;
+            border-radius: 30px;
+            font-weight: 800;
+            display: inline-block;
+            margin-bottom: 0.4rem;
+        }
+        .comparison-footer {
+            margin-top: 2.5rem;
+            background: var(--primary);
+            padding: 1.2rem 1.8rem;
+            border-radius: 60px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            color: white;
+            flex-wrap: wrap;
+        }
+        .economia-badge {
+            background: rgba(255,255,255,0.1);
+            padding: 0.4rem 1.2rem;
+            border-radius: 50px;
+            font-size: 0.95rem;
+        }
+
+        .form-section {
+            background: white;
+            border-radius: var(--radius-sm);
+            padding: 2.8rem;
+            box-shadow: 0 20px 30px -6px rgba(29, 53, 61, 0.06);
+            border: 1px solid var(--border-soft);
+            margin-bottom: 2rem;
+        }
+        
+        .form-section h2 {
+            font-size: 2rem;
+            margin-bottom: 1rem;
+            color: var(--text-dark);
+        }
+        
+        .form-section h2::after {
+            display: none;
+        }
+        
+        .form-intro {
+            font-size: 1.2rem;
+            color: var(--text-soft);
+            margin-bottom: 2rem;
+            line-height: 1.5;
+        }
+        
+        .form-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 1.5rem;
+        }
+        .full-width {
+            grid-column: span 2;
+        }
+        .form-group {
+            display: flex;
+            flex-direction: column;
+            gap: 0.4rem;
+        }
+        .form-group label {
+            font-size: 0.8rem;
+            font-weight: 700;
+            color: var(--primary-dark);
+            text-transform: uppercase;
+            letter-spacing: 0.02em;
+        }
+        .form-group input,
+        .form-group select,
+        .form-group textarea {
+            padding: 0.9rem 1.4rem;
+            border: 2px solid var(--border-soft);
+            border-radius: 50px;
+            background: #fafdfd;
+            font-family: 'Inter', sans-serif;
+            font-size: 0.95rem;
+            transition: 0.15s;
+            width: 100%;
+        }
+        .form-group input:focus,
+        .form-group select:focus,
+        .form-group textarea:focus {
+            border-color: var(--accent);
+            box-shadow: 0 0 0 3px rgba(230,126,34,0.1);
+            outline: none;
+        }
+        
+        .radio-group {
+            display: flex;
+            gap: 1.5rem;
+            flex-wrap: wrap;
+            padding: 0.5rem 0;
+        }
+        .radio-option {
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+        }
+        .radio-option input[type="radio"] {
+            width: 18px;
+            height: 18px;
+            accent-color: var(--accent);
+        }
+        
+        .trust-badges {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 1rem;
+            justify-content: center;
+            margin: 2rem 0;
+            padding: 1rem;
+            background: var(--accent-soft);
+            border-radius: 60px;
+        }
+        .trust-badge {
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+            font-size: 0.85rem;
+            color: var(--text-soft);
+        }
+        .trust-badge i {
+            color: var(--accent);
+            font-size: 1rem;
+        }
+        
+        .final-message {
+            background: var(--accent-soft);
+            border-radius: 30px;
+            padding: 1.5rem;
+            margin: 1.5rem 0;
+            text-align: center;
+            border-left: 4px solid var(--accent);
+        }
+        .final-message p {
+            margin: 0;
+            font-style: italic;
+            color: var(--primary-dark);
+        }
+        .final-message strong {
+            color: var(--accent);
+        }
+        
+        .checkbox-group {
+            display: flex;
+            gap: 1rem;
+            align-items: start;
+        }
+        .checkbox-group input[type="checkbox"] {
+            width: 20px;
+            height: 20px;
+            margin-top: 0.2rem;
+            accent-color: var(--accent);
+        }
+        hr {
+            border: 1px solid var(--border-soft);
+            width: 100%;
+        }
+
+        .footer {
+            margin-top: 6rem;
+            background: var(--primary-dark);
+            color: #cee2e6;
+            border-radius: 64px 64px 0 0;
+            padding: 3.8rem 2.8rem 2rem;
+        }
+        .footer-grid {
+            display: grid;
+            grid-template-columns: 1.2fr 0.9fr 0.9fr 1.3fr;
+            gap: 2.2rem;
+        }
+        .footer-logo {
+            color: white;
+            font-size: 1.9rem;
+            font-weight: 700;
+        }
+        .footer-contact i {
+            margin-right: 0.8rem;
+            color: var(--gold);
+        }
+        .footer-links a {
+            display: block;
+            color: #bdd7dd;
+            margin: 0.7rem 0;
+            font-weight: 400;
+            text-decoration: none;
+        }
+        .footer-links a:hover {
+            color: var(--gold);
+        }
+        .footer-cta-box {
+            background: rgba(255,255,255,0.05);
+            border-radius: 32px;
+            padding: 1.8rem;
+        }
+        .copyright {
+            text-align: center;
+            margin-top: 3.5rem;
+            color: #7a9fa6;
+            border-top: 1px solid rgba(255,255,255,0.1);
+            padding-top: 2rem;
+        }
+
+        .watermark {
+            position: fixed;
+            bottom: 20px;
+            right: 20px;
+            background: var(--accent);
+            color: white;
+            padding: 0.4rem 1.2rem;
+            border-radius: 50px;
+            font-size: 0.85rem;
+            font-weight: 600;
+            box-shadow: 0 6px 14px rgba(0,0,0,0.1);
+            z-index: 99;
+            pointer-events: none;
+        }
+
+        @media (max-width: 1000px) {
+            .highlights-row { flex-direction: column; }
+            .highlights-dual { grid-template-columns: 1fr; }
+        }
+        
+        @media (max-width: 800px) {
+            .container { padding: 0 1.5rem; }
+            .hero { flex-direction: column; padding: 2rem; }
+            .hero-text p { max-width: 100%; }
+            .hero-stats { width: 100%; margin-top: 2rem; }
+            .form-grid { grid-template-columns: 1fr; }
+            .full-width { grid-column: span 1; }
+            .nav-links { display: none; }
+            .hamburger { display: block; }
+            .footer-grid { grid-template-columns: 1fr; gap: 2rem; }
+            .comparison-footer { flex-direction: column; gap: 1rem; align-items: flex-start; }
+        }
+
+        @media (max-width: 480px) {
+            h1 { font-size: 2.2rem; }
+            .grid-4 { grid-template-columns: 1fr; }
+            .stat-grid { grid-template-columns: 1fr; }
+            .hero-stats { padding: 1.8rem; }
+            .comparison-table-wrapper { padding: 1.5rem; }
+            .form-section { padding: 1.5rem; }
+            .highlight-card-large { flex-direction: column; text-align: center; }
+            .trust-badges { flex-direction: column; align-items: center; }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <nav class="navbar">
+            <div class="logo">IMOPARTICULARES</div>
+            <div class="hamburger">
+                <i class="fas fa-bars"></i>
+            </div>
+            <div class="nav-links">
+                <a href="#vantagens">Como funciona</a>
+                <a href="#situacoes">Situações</a>
+                <a href="#atuacao">Áreas</a>
+                <a href="#formulario">Preciso de ajuda</a>
+                <a href="#formulario" class="btn btn-outline" style="padding:0.5rem 1.8rem;"><i class="fas fa-heart"></i> Falar agora</a>
+            </div>
+        </nav>
+
+        <section id="hero" class="hero">
+            <article class="hero-text">
+                <h1>Antes de perder o seu imóvel,<br><span style="color: var(--accent);">fale connosco.</span></h1>
+                <p>Podemos ajudá-lo a vender com dignidade — e muitas vezes por mais valor do que imagina.</p>
+                
+                <div class="highlights-row">
+                    <div class="highlight-card">
+                        <i class="fas fa-gavel"></i>
+                        <div class="highlight-content">
+                            <h4>Venda antes do leilão</h4>
+                            <div class="highlight-value">Proteja-se</div>
+                            <div class="highlight-desc">Evite perdas de dezenas de milhares</div>
+                        </div>
+                    </div>
+                    <div class="highlight-card">
+                        <i class="fas fa-clock"></i>
+                        <div class="highlight-content">
+                            <h4>Resposta rápida</h4>
+                            <div class="highlight-value">48h</div>
+                            <div class="highlight-desc">Proposta justa e sem compromisso</div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="badge-group">
+                    <span class="badge"><i class="fas fa-shield-alt"></i> 0% Comissões</span>
+                    <span class="badge badge-urgent"><i class="fas fa-exclamation-triangle"></i> Urgente? Fale já</span>
+                    <span class="badge"><i class="fas fa-bolt"></i> Pagamento rápido</span>
+                </div>
+                <a href="#formulario" class="btn btn-emergency"><i class="fas fa-comment-dots"></i> Quero saber como posso salvar o meu imóvel</a>
+            </article>
+            <aside class="hero-stats">
+                <div class="stat-grid">
+                    <div class="stat-item"><span class="stat-number">0%</span><span class="stat-label">Comissões</span></div>
+                    <div class="stat-item"><span class="stat-number">48h</span><span class="stat-label">Proposta garantida</span></div>
+                    <div class="stat-item"><span class="stat-number">+30%</span><span class="stat-label">Valor vs leilão</span></div>
+                    <div class="stat-item"><span class="stat-number">80%</span><span class="stat-label">Mais rápido</span></div>
+                </div>
+                <div class="hero-stats-footer">
+                    <i class="fas fa-users"></i> Temos experiência em ajudar proprietários a evitar perdas significativas
+                </div>
+            </aside>
+        </section>
+
+        <section id="situacoes" class="section-dark">
+            <h2 style="color: var(--primary-dark);">Situações que conseguimos resolver</h2>
+            <p style="font-size: 1.2rem; color: var(--text-soft); margin-bottom: 2rem;">Se está numa destas situações, o tempo conta. Fale connosco hoje.</p>
+            
+            <div class="grid-4">
+                <article class="card"><i class="fas fa-gavel"></i><h3>Penhoras / Leilão</h3><p>Imóveis em execução fiscal ou judicial. Venda antes do leilão e proteja o seu património.</p></article>
+                <article class="card"><i class="fas fa-tree"></i><h3>Heranças</h3><p>Imóveis por partilhar? Resolvemos de forma rápida e justa para todos os herdeiros.</p></article>
+                <article class="card"><i class="fas fa-heart-broken"></i><h3>Divórcio</h3><p>Precisa de vender para partilhar? Proposta justa que respeita ambas as partes.</p></article>
+                <article class="card"><i class="fas fa-clock"></i><h3>Venda Urgente</h3><p>Precisa de liquidez rápida. Qualquer estado de conservação, sem obras.</p></article>
+                <article class="card"><i class="fas fa-globe"></i><h3>Emigrantes</h3><p>Vive fora de Portugal? Tratamos de tudo à distância, com total segurança.</p></article>
+                <article class="card"><i class="fas fa-credit-card"></i><h3>Dívidas Bancárias</h3><p>Dificuldade em pagar o crédito? Ajudamos a evitar execuções.</p></article>
+                <article class="card"><i class="fas fa-home"></i><h3>Venda Direta</h3><p>Sem imobiliárias, sem comissões. Processo transparente e humano.</p></article>
+                <article class="card"><i class="fas fa-file-signature"></i><h3>Oposição à venda</h3><p>Tem um processo em tribunal? Fale connosco antes de decidir.</p></article>
+            </div>
+
+            <div class="highlights-dual">
+                <article class="highlight-card-large">
+                    <i class="fas fa-gavel"></i>
+                    <div class="highlight-text">
+                        <strong style="font-size: 1.3rem; display: block; margin-bottom: 0.3rem;">Venda antes do leilão</strong>
+                        O seu imóvel pode valer muito mais do que a dívida. Não deixe que o tribunal decida por si.
+                    </div>
+                </article>
+                
+                <article class="highlight-card-large">
+                    <i class="fas fa-truck-moving"></i>
+                    <div class="highlight-text">
+                        <strong style="font-size: 1.3rem; display: block; margin-bottom: 0.3rem;">Mudança oferecida</strong>
+                        Se a mudança é um problema, temos a solução: oferecemos para qualquer zona do país
+                        <span class="badge-pais">Portugal Continental</span>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <section id="vantagens" class="comparison-section">
+            <h2>Comparação: Vender connosco vs outras opções</h2>
+            <p style="font-size: 1.1rem; margin-bottom: 1.5rem; color: var(--text-soft);">A diferença é clara — e pode ser dezenas de milhares de euros.</p>
+            
+            <div class="comparison-table-wrapper">
+                <table class="comparison-table">
+                    <thead>
+                        <tr>
+                            <th></th>
+                            <th>Agência Imobiliária</th>
+                            <th>Tribunal / Leilão</th>
+                            <th>Venda Direta IMOPARTICULARES</th>
+                        </thead>
+                    <tbody>
+                        <tr><th>Comissão</th><td>5% a 6%</td><td>Taxas judiciais ~5%</td><td class="highlight-col"><strong>0%</strong></td></tr>
+                        <tr><th>Tempo até receber</th><td>3 a 6 meses</td><td>6 a 18 meses</td><td class="highlight-col"><strong>2 a 4 semanas</strong></td></tr>
+                        <tr><th>Proposta garantida</th><td><i class="fas fa-times-circle"></i> Não</td><td><i class="fas fa-times-circle"></i> Não</td><td class="highlight-col"><i class="fas fa-check-circle"></i> Sim</td></tr>
+                        <tr><th>Apoio jurídico</th><td><i class="fas fa-times-circle"></i> Não</td><td><i class="fas fa-times-circle"></i> Não</td><td class="highlight-col"><i class="fas fa-check-circle"></i> Sim, gratuito</td></tr>
+                        <tr><th>Compra qualquer estado</th><td><i class="fas fa-times-circle"></i> Não</td><td><i class="fas fa-times-circle"></i> Não</td><td class="highlight-col"><i class="fas fa-check-circle"></i> Sim</td></tr>
+                    </tbody>
+                </table>
+                
+                <div class="comparison-footer">
+                    <span><i class="fas fa-piggy-bank"></i> 💰 Poupe milhares de euros + receba em semanas</span>
+                    <a href="#formulario" class="btn btn-gold">Quero saber quanto posso salvar</a>
+                </div>
+            </div>
+        </section>
+
+        <section id="atuacao" style="margin: 4rem 0 1rem;">
+            <h2>Áreas de atuação</h2>
+            <p style="margin-bottom: 0.5rem;">Grande Lisboa — qualquer estado de conservação.</p>
+            <p style="margin-bottom: 2rem; font-size: 0.85rem; color: var(--text-soft);"><i class="fas fa-chart-line"></i> Valores médios de mercado 2026</p>
+            <div class="grid-4">
+                <article class="card"><i class="fas fa-map-marker-alt"></i><h3>Sintra</h3><div class="price-tag">€2.651/m²</div><p>Colares, Mem Martins, Queluz, Cacém, Rio de Mouro</p></article>
+                <article class="card"><i class="fas fa-map-marker-alt"></i><h3>Oeiras</h3><div class="price-tag">€5.521/m²</div><p>Algés, Paço de Arcos, Carnaxide, Linda-a-Velha</p></article>
+                <article class="card"><i class="fas fa-map-marker-alt"></i><h3>Amadora</h3><div class="price-tag">€3.115/m²</div><p>Reboleira, Damaia, Alfragide, Brandoa, Buraca</p></article>
+                <article class="card"><i class="fas fa-map-marker-alt"></i><h3>Odivelas</h3><div class="price-tag">€3.462/m²</div><p>Pontinha, Famões, Ramada, Caneças, Olival Basto</p></article>
+                <article class="card"><i class="fas fa-map-marker-alt"></i><h3>Loures</h3><div class="price-tag">€2.517/m²</div><p>Sacavém, Moscavide, Portela, Bobadela, Camarate</p></article>
+            </div>
+        </section>
+
+        <section id="formulario" style="margin-top: 5rem;">
+            <div class="form-section">
+                <h2>Venda antes do leilão.<br>Proteja o seu património.</h2>
+                <div class="form-intro">
+                    Sei que nem sempre vender é uma escolha fácil.<br>
+                    Mas há momentos em que agir rápido pode fazer toda a diferença.<br>
+                    Preencha os dados abaixo — nós tratamos do resto com total discrição.
+                </div>
+                
+                <form action="#" method="post">
+                    <div class="form-grid">
+                        <div class="form-group full-width">
+                            <label style="color: var(--accent);">📋 Dados do Proprietário</label>
+                            <hr>
+                        </div>
+                        <div class="form-group">
+                            <label for="nome">Nome Completo *</label>
+                            <input type="text" id="nome" name="nome" placeholder="Como se chama?" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="telefone">Telemóvel *</label>
+                            <input type="tel" id="telefone" name="telefone" placeholder="+351 912 345 678" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="email">Email (opcional)</label>
+                            <input type="email" id="email" name="email" placeholder="maria@email.com">
+                        </div>
+                        
+                        <div class="form-group full-width">
+                            <label style="color: var(--accent);">🏠 Sobre o Imóvel</label>
+                            <hr>
+                        </div>
+                        <div class="form-group">
+                            <label for="zona">Zona *</label>
+                            <select id="zona" name="zona" required>
+                                <option value="">Selecione...</option>
+                                <option value="sintra">Sintra</option>
+                                <option value="oeiras">Oeiras</option>
+                                <option value="amadora">Amadora</option>
+                                <option value="odivelas">Odivelas</option>
+                                <option value="loures">Loures</option>
+                                <option value="outro">Outra zona</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label for="tipo_imovel">Tipo de Imóvel *</label>
+                            <select id="tipo_imovel" name="tipo_imovel" required>
+                                <option value="">Selecione...</option>
+                                <option value="apartamento">Apartamento</option>
+                                <option value="moradia">Moradia</option>
+                                <option value="terreno">Terreno</option>
+                                <option value="comercial">Comercial / Loja</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label for="quartos">Nº de Quartos</label>
+                            <input type="number" id="quartos" name="quartos" placeholder="Ex: 2">
+                        </div>
+                        <div class="form-group">
+                            <label for="conservacao">Estado de Conservação</label>
+                            <select id="conservacao" name="conservacao">
+                                <option value="">Selecione...</option>
+                                <option value="bom">Bom estado</option>
+                                <option value="medio">Precisa de pequenas obras</option>
+                                <option value="recuperar">Precisa de renovação total</option>
+                            </select>
+                        </div>
+                        
+                        <div class="form-group full-width">
+                            <label style="color: var(--accent);">💬 Como podemos ajudá-lo neste momento?</label>
+                            <hr>
+                        </div>
+                        <div class="form-group full-width">
+                            <div class="radio-group">
+                                <label class="radio-option">
+                                    <input type="radio" name="urgencia" value="urgente"> ⚠️ Urgente (penhora/leilão iminente)
+                                </label>
+                                <label class="radio-option">
+                                    <input type="radio" name="urgencia" value="normal"> 📅 Venda normal, sem pressa
+                                </label>
+                                <label class="radio-option">
+                                    <input type="radio" name="urgencia" value="outro"> 🤔 Ainda estou a pensar
+                                </label>
+                            </div>
+                        </div>
+                        
+                        <div class="form-group full-width">
+                            <label for="observacoes">Explique-nos brevemente a sua situação</label>
+                            <textarea id="observacoes" name="observacoes" rows="3" placeholder="Ex: Estou com um processo de penhora, o imóvel vai a leilão em 2 meses. Preciso de ajuda urgente..."></textarea>
+                        </div>
+                        
+                        <div class="form-group full-width">
+                            <label for="valor">Tem algum valor em mente? (opcional)</label>
+                            <input type="number" id="valor" name="valor" placeholder="Ex: 150.000">
+                        </div>
+                        
+                        <div class="full-width trust-badges">
+                            <span class="trust-badge"><i class="fas fa-check-circle"></i> Sem compromisso</span>
+                            <span class="trust-badge"><i class="fas fa-bolt"></i> Resposta em 48h</span>
+                            <span class="trust-badge"><i class="fas fa-lock"></i> Total confidencialidade</span>
+                            <span class="trust-badge"><i class="fas fa-gavel"></i> Especialistas em situações urgentes</span>
+                        </div>
+                        
+                        <div class="full-width final-message">
+                            <p>✨ <strong>Já ajudamos famílias a evitar perdas de dezenas de milhares de euros.</strong><br>
+                            O seu caso pode ter solução — mas o tempo conta.</p>
+                        </div>
+                        
+                        <div class="form-group full-width checkbox-group">
+                            <input type="checkbox" id="privacidade" name="privacidade" required>
+                            <label for="privacidade" style="font-weight: 400; text-transform: none;">Li e aceito a <a href="politica-privacidade.html" target="_blank" style="color: var(--accent);">Política de Privacidade</a> — os seus dados estão seguros.</label>
+                        </div>
+                    </div>
+                    
+                    <div style="margin-top: 2rem; text-align: center;">
+                        <button type="submit" class="btn btn-emergency" style="padding: 1.2rem 3rem;">
+                            <i class="fas fa-heart"></i> Quero saber quanto posso salvar
+                        </button>
+                        <p style="margin-top: 1rem; font-size: 0.8rem; color: var(--text-soft);">
+                            <i class="fas fa-phone-alt"></i> Ou se preferir, ligue-nos: <strong style="color: var(--accent);">+351 917 211 819</strong>
+                        </p>
+                    </div>
+                </form>
+            </div>
+        </section>
+    </div>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div>
+                    <div class="footer-logo">IMOPARTICULARES</div>
+                    <p style="margin: 1.2rem 0; color: #bbdbdf;">Ajudamos famílias a vender os seus imóveis com dignidade, rapidez e sem comissões.</p>
+                    <div style="display: flex; gap: 1.5rem; font-size: 1.5rem; color: #8ecbd1;">
+                        <i class="fab fa-facebook"></i>
+                        <i class="fab fa-instagram"></i>
+                        <i class="fab fa-linkedin"></i>
+                    </div>
+                </div>
+                <div class="footer-contact">
+                    <h4 style="color: white; margin-bottom: 1.4rem;">Contactos</h4>
+                    <p><i class="fas fa-map-pin"></i> Quinta da Marinha, Cascais, Portugal</p>
+                    <p style="margin-top: 1rem;"><i class="fas fa-phone-alt"></i> +351 917 211 819</p>
+                    <p><i class="fas fa-envelope"></i> contacto@imoparticulares.pt</p>
+                    <p><i class="far fa-clock"></i> Seg–Sex: 9h–20h · Sáb: 10h–14h</p>
+                </div>
+                <div class="footer-links">
+                    <h4 style="color: white; margin-bottom: 1.4rem;">Links Rápidos</h4>
+                    <a href="#vantagens">Como funciona</a>
+                    <a href="#situacoes">Situações urgentes</a>
+                    <a href="#formulario">Preciso de ajuda</a>
+                    <a href="politica-privacidade.html" target="_blank">Política de Privacidade</a>
+                </div>
+                <div class="footer-cta-box">
+                    <h4 style="color: white;">Precisa de ajuda urgente?</h4>
+                    <p style="color: #cde1e5; margin: 1rem 0;">Fale connosco hoje. O tempo conta.</p>
+                    <a href="#formulario" class="btn btn-gold" style="font-weight: 700;"><i class="fas fa-heart"></i> Quero uma solução</a>
+                </div>
+            </div>
+            <div class="copyright">
+                © 2026 IMOPARTICULARES. Todos os direitos reservados. Feito com ❤️ em Portugal.
+            </div>
+        </div>
+    </footer>
+
+    <div class="watermark">
+        IMOPARTICULARES
+    </div>
+
+    <script>
+        (function() {
+            const hamburger = document.querySelector('.hamburger');
+            const navLinks = document.querySelector('.nav-links');
+            if (hamburger && navLinks) {
+                hamburger.addEventListener('click', function() {
+                    navLinks.style.display = navLinks.style.display === 'flex' ? 'none' : 'flex';
+                });
+            }
+            
+            document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+                anchor.addEventListener('click', function (e) {
+                    const href = this.getAttribute('href');
+                    if (href && href !== '#') {
+                        e.preventDefault();
+                        const target = document.querySelector(href);
+                        if (target) {
+                            target.scrollIntoView({
+                                behavior: 'smooth',
+                                block: 'start'
+                            });
+                        }
+                    }
+                });
+            });
+        })();
+    </script>
+</body>
+</html>
